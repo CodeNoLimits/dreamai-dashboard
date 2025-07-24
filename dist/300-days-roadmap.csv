@@ -1,0 +1,301 @@
+Day,Date,Phase,MRR_EUR,Main_Task_1,Main_Task_2,Main_Task_3,Priority,Status,Owner,EstimatedHours,Category,Notes
+1,2025-01-17,Foundation,0,Submit Israel Innovation Authority,Voice2Text Landing Live 🎤,Contact 5 VCs Israël 📧,Medium,Pending,Team,8,Development,Day 1 of 300-day roadmap to unicorn status
+2,2025-01-18,Foundation,0,Ariel: Contact 199 Ventures + Emblem,ProductHunt + HackerNews Launch,OurCrowd Video 90 sec 📹,Medium,Pending,Team,8,Development,Day 2 of 300-day roadmap to unicorn status
+3,2025-01-19,Foundation,9,Fusion VC Event Participation,HackerNews Momentum 📈,First Revenue Push 💰,Medium,Pending,Team,8,Development,Day 3 of 300-day roadmap to unicorn status
+4,2025-01-20,Foundation,100,ProductHunt Launch Day 🏆,VC Follow-up Sequence 📧,B2B Sales Pipeline Launch,Medium,Pending,Team,8,Development,Day 4 of 300-day roadmap to unicorn status
+5,2025-01-21,Foundation,300,Customer Success Documentation 📹,VC Meeting Scheduling 📅,B2B Pipeline Optimization 📈,Medium,Pending,Team,8,Development,Day 5 of 300-day roadmap to unicorn status
+6,2025-01-22,Foundation,500,Community Building Focus 👥,Content Marketing Blitz 📝,Customer Onboarding Optimization,Medium,Pending,Team,8,Development,Day 6 of 300-day roadmap to unicorn status
+7,2025-01-23,Foundation,650,Week 2 Strategic Planning 📋,VC Pitch Deck Refinement,Family & Personal Time 👨‍👩‍👧‍👦,Medium,Pending,Team,8,Development,Day 7 of 300-day roadmap to unicorn status
+8,2025-01-24,Foundation,700,First VC Pitch Meeting,B2B Sales Process Scaling 📈,Product Feature Sprint 🔧,Medium,Pending,Team,8,Development,Day 8 of 300-day roadmap to unicorn status
+9,2025-01-25,Foundation,900,B2B Sales Pipeline Analysis & Optimization 📈,Second VC Pitch Meeting Prep,Customer Success Program Implementation,Medium,Pending,Team,8,Development,Day 9 of 300-day roadmap to unicorn status
+10,2025-01-26,Foundation,1050,Hetz Ventures VC Pitch Meeting,Medical Transcription Segment Deep Dive 🎥,Custom Vocabulary Feature Launch,High,Pending,Team,8,Development,Day 10 of 300-day roadmap to unicorn status
+11,2025-01-27,Foundation,1200,Medical Partnership Outreach 🎥,HIPAA Compliance Deep Research 🔒,Hetz Ventures Follow-up & Due Diligence,Medium,Pending,Team,8,Development,Day 11 of 300-day roadmap to unicorn status
+12,2025-01-28,Foundation,1350,Healthcare Partnership Pilot Setup 🏥,Premium Pricing A/B Test Analysis,VC Term Sheet Preparation 📋,Medium,Pending,Team,8,Development,Day 12 of 300-day roadmap to unicorn status
+13,2025-01-29,Foundation,1500,Premium Pricing Optimization Rollout 💰,Customer Testimonial Distribution 📢,Strategic Weekend Planning Session 🗓️,Medium,Pending,Team,8,Development,Day 13 of 300-day roadmap to unicorn status
+14,2025-01-30,Foundation,1650,VC Term Sheet Finalization 📋,Week 3 Strategic Planning 🗓️,Personal Development & Learning 📚,Medium,Pending,Team,8,Development,Day 14 of 300-day roadmap to unicorn status
+15,2025-01-31,Foundation,1350,MRR Milestone Push 💰,First Hire Planning 👥,VC Pipeline Expansion,Medium,Pending,Team,8,Development,Day 15 of 300-day roadmap to unicorn status
+16,2025-02-01,Foundation,1750,Hetz Ventures Term Sheet Signature 📋,First Employee Onboarding Launch 👥,Partnership Pilot Acceleration 🏥,Medium,Pending,Team,8,Development,Day 16 of 300-day roadmap to unicorn status
+17,2025-02-02,Foundation,1900,Marie Dubois Training Day 2 📚,Partnership Pilot Results Analysis,Series Seed Due Diligence Kickoff 📋,Medium,Pending,Team,8,Development,Day 17 of 300-day roadmap to unicorn status
+18,2025-02-03,Foundation,1450,Product-Market Fit Analysis,Scale Customer Success Process,Medical Vertical Strategy 🏥,Medium,Pending,Team,8,Development,Day 18 of 300-day roadmap to unicorn status
+19,2025-02-04,Foundation,2200,Marie's Independent Sales Management 👩‍,Real-time Collaboration Beta Feedback Collection,Hospital Partnership Scaling Strategy 🏥,Medium,Pending,Team,8,Development,Day 19 of 300-day roadmap to unicorn status
+20,2025-02-05,Foundation,1950,"€2,000 MRR Milestone Achievement",First Hire Finalization 👥,HIPAA Compliance Project Launch 🎥,High,Pending,Team,8,Development,Day 20 of 300-day roadmap to unicorn status
+21,2025-02-06,Foundation,0,Week 3 Performance Review,Strategic Planning Session,Team Performance Optimization 💪,Medium,Pending,Team,8,Development,Day 21 of 300-day roadmap to unicorn status
+22,2025-02-07,Foundation,1815,Enterprise Healthcare Campaign 🏥,Annual Subscription Promotion 💰,Mobile App Development Planning 📱,Medium,Pending,Team,8,Development,Day 22 of 300-day roadmap to unicorn status
+23,2025-02-08,Foundation,1950,Enterprise Healthcare Demos 🏥,VC Meeting - Fusion VC Follow-up,Product Feature Sprint,Medium,Pending,Team,8,Development,Day 23 of 300-day roadmap to unicorn status
+24,2025-02-09,Foundation,2180,Enterprise Deal Closing Sprint 🏥,Series A Pitch Deck Creation,Mobile App Alpha Launch 📱,Medium,Pending,Team,8,Development,Day 24 of 300-day roadmap to unicorn status
+25,2025-02-10,Foundation,1,Hospital Partnership Expansion 🏥,Real-time Collaboration Beta Launch,Marie's First Month Performance Review 👩‍,Medium,Pending,Team,8,Development,Day 25 of 300-day roadmap to unicorn status
+26,2025-02-11,Foundation,2800,"Final MRR Push to €2,800 💰",VC Term Sheet Negotiations,Team Finalization & Offers 💪,Medium,Pending,Team,8,Development,Day 26 of 300-day roadmap to unicorn status
+27,2025-02-12,Foundation,3,Weekend Sales Acceleration 💰,VC Term Sheet Final Negotiations,Mobile App Beta Optimization 📱,Medium,Pending,Team,8,Development,Day 27 of 300-day roadmap to unicorn status
+28,2025-02-13,Foundation,3000,"Final MRR Sprint to €3,000 🏆",Series A Term Sheet Signature,Mobile App Beta Launch 📱,Medium,Pending,Team,8,Development,Day 28 of 300-day roadmap to unicorn status
+29,2025-02-14,Foundation,2850,Final MRR Push Before Phase 1 Completion 💰,Real-time Collaboration Feature Launch,Phase 1 Retrospective & Documentation,Medium,Pending,Team,8,Development,Day 29 of 300-day roadmap to unicorn status
+30,2025-02-15,Foundation,3,Final MRR Push to €3k,VC Term Sheet Negotiation,Team Expansion Execution 👥,Critical,Pending,Team,8,Development,Day 30 of 300-day roadmap to unicorn status
+31,2025-02-16,Growth,3000,New Team Onboarding 👥,Enterprise Sales Strategy Launch 🏢,Platform Architecture Planning 🏗️,Medium,Pending,Team,8,Development,Day 31 of 300-day roadmap to unicorn status
+32,2025-02-17,Growth,3000,Marie Dubois Onboarding (SDR France),Enterprise Feature Development Sprint,€3.5k MRR Target Push 📈,Medium,Pending,Team,8,Development,Day 32 of 300-day roadmap to unicorn status
+33,2025-02-18,Growth,3150,Hospital Saint-Louis Demo (First Enterprise) 🏥,Team Building & Cultural Integration 👥,Product Iteration Based on Enterprise Feedback 🔧,Medium,Pending,Team,8,Development,Day 33 of 300-day roadmap to unicorn status
+34,2025-02-19,Foundation,3320,Spiritual Foundation & Gratitude 🙏,Strategic Week 6 Planning (Light Work) 📋,Family Time & Personal Balance ⚖️,Medium,Pending,Team,8,Development,Day 34 of 300-day roadmap to unicorn status
+35,2025-02-20,Growth,4015,iOS Marketing Amplification 📱,Central Hub Platform Breakthrough 🌌,UK Public Beta Launch 🇬🇧,Medium,Pending,Team,8,Development,Day 35 of 300-day roadmap to unicorn status
+36,2025-02-21,Growth,4520,SERIES A FUNDING CLOSING 🏆,Central Hub Platform Beta Launch 🌌,Weekend Revenue Acceleration 💰,Medium,Pending,Team,8,Development,Day 36 of 300-day roadmap to unicorn status
+37,2025-02-22,Growth,3500,Enterprise Deal Pipeline Acceleration 📈,Platform API Development Sprint 🔧,France Team Productivity Optimization,Medium,Pending,Team,8,Development,Day 37 of 300-day roadmap to unicorn status
+38,2025-02-23,Growth,3800,Enterprise Deal Closure Execution 💰,API v2.0 Final Testing & Documentation 🔧,Israel Tech Team Sprint Review,Medium,Pending,Team,8,Development,Day 38 of 300-day roadmap to unicorn status
+39,2025-02-24,Growth,4200,VC Customer Reference Calls Execution 📞,API v2.0 Production Launch,Final Enterprise Deal Push,Medium,Pending,Team,8,Development,Day 39 of 300-day roadmap to unicorn status
+40,2025-02-25,Growth,6200,European Market Expansion Strategy 🇪🇺,Platform Scaling Architecture 🌌,Strategic Team Expansion 💪,High,Pending,Team,8,Development,Day 40 of 300-day roadmap to unicorn status
+41,2025-02-26,Growth,4580,Weekend Enterprise Follow-up 📧,Team Development Planning 👥,Product Roadmap Refinement 🗺️,Medium,Pending,Team,8,Development,Day 41 of 300-day roadmap to unicorn status
+42,2025-02-27,Growth,4750,€5k MRR Milestone Achievement,Customer Success Manager Hiring 👥,UK Market Entry Execution 🇬🇧,Medium,Pending,Team,8,Development,Day 42 of 300-day roadmap to unicorn status
+43,2025-02-28,Growth,5150,VC Term Sheet Negotiation Execution,UK Marketing Campaign Launch 🇬🇧,Mobile App Development Progress 📱,Medium,Pending,Team,8,Development,Day 43 of 300-day roadmap to unicorn status
+44,2025-03-01,Growth,4200,Enterprise Pipeline Execution,Product Development Sprint 🛠️,France-Israel Coordination Meeting,Medium,Pending,Team,8,Development,Day 44 of 300-day roadmap to unicorn status
+45,2025-03-02,Growth,7200,Android App Global Launch 📱,German Market Beta Launch 🇩🇪,Central Hub Platform Evolution 🌌,Medium,Pending,Team,8,Development,Day 45 of 300-day roadmap to unicorn status
+46,2025-03-03,Growth,4500,Enterprise Feature Showcase 🎬,Technical Architecture Review 🏗️,Competitive Intelligence & Positioning,Medium,Pending,Team,8,Development,Day 46 of 300-day roadmap to unicorn status
+47,2025-03-04,Growth,4750,Enterprise Deal Closure Push 💰,Product Roadmap Planning 🗺️,Team Performance Reviews 👥,Medium,Pending,Team,8,Development,Day 47 of 300-day roadmap to unicorn status
+48,2025-03-05,Growth,6750,Week 7 Strategic Review,Team Vision Alignment Session,Personal Development & Well-being 🧘,Medium,Pending,Team,8,Development,Day 48 of 300-day roadmap to unicorn status
+49,2025-03-06,Growth,6750,Final Phase 2 Strategy Session,International Expansion Deep Dive,Series A Preparation Intensive 💰,Medium,Pending,Team,8,Development,Day 49 of 300-day roadmap to unicorn status
+50,2025-03-07,Growth,8200,Global Enterprise Acceleration,Central Hub Platform Scaling 🌌,Innovation Pipeline Acceleration 🔬,High,Pending,Team,8,Development,Day 50 of 300-day roadmap to unicorn status
+51,2025-03-08,Growth,7100,High-Velocity Deal Execution 💰,Platform Performance Optimization,International Partner Outreach,Medium,Pending,Team,8,Development,Day 51 of 300-day roadmap to unicorn status
+52,2025-03-09,Growth,8200,Airbus Enterprise Deal Closure 🛫,Platform Security Enhancement 🔒,International Partner Meetings 📞,Medium,Pending,Team,8,Development,Day 52 of 300-day roadmap to unicorn status
+53,2025-03-10,Growth,10,Final MRR Push to €10k Target,Security Feature Go-Live 🔒,Phase 3 Team Scaling Plan 👥,Medium,Pending,Team,8,Development,Day 53 of 300-day roadmap to unicorn status
+54,2025-03-11,Growth,10100,Phase 2 Success Consolidation,Advanced Platform Features Development,International Operations Setup,Medium,Pending,Team,8,Development,Day 54 of 300-day roadmap to unicorn status
+55,2025-03-12,Growth,9200,Phase 2 Final Sprint Launch 🏁,Global Platform Leadership Establishment 🌌,Advanced AI Features Launch 🤖,Medium,Pending,Team,8,Development,Day 55 of 300-day roadmap to unicorn status
+56,2025-03-13,Growth,10100,Phase 3 Strategic Planning Session,Team Alignment & Culture Session 👥,Personal Development & Well-being 🧘,Medium,Pending,Team,8,Development,Day 56 of 300-day roadmap to unicorn status
+57,2025-03-14,Growth,10100,Phase 3 Preparation Week Launch,International Market Entry Acceleration,Advanced Platform Development Sprint 💻,Medium,Pending,Team,8,Development,Day 57 of 300-day roadmap to unicorn status
+58,2025-03-15,Growth,10100,International Operations Finalization,Platform Performance Optimization,VP Sales Final Decision & Onboarding 👔,Medium,Pending,Team,8,Development,Day 58 of 300-day roadmap to unicorn status
+59,2025-03-16,Growth,10000,"FINAL MRR PUSH TO €10,000 🏆",Global Platform Dominance Confirmation 🌌,Phase 3 Strategic Planning,Medium,Pending,Team,8,Development,Day 59 of 300-day roadmap to unicorn status
+60,2025-03-17,Growth,10,Final MRR Push to €10k,Series A Preparation Launch 💰,Platform Feature Completion 🏗️,Critical,Pending,Team,8,Development,Day 60 of 300-day roadmap to unicorn status
+61,2025-03-18,Growth,10000,International Market Entry Strategy,Advanced AI Features Development 🤖,Mobile App Development Kickoff 📱,Medium,Pending,Team,8,Development,Day 61 of 300-day roadmap to unicorn status
+62,2025-03-19,Platform,10100,German Market Entry Execution 🇩🇪,Platform API v2.0 Development 🔧,VP Sales Team Building 👥,Medium,Pending,Team,8,Development,Day 62 of 300-day roadmap to unicorn status
+63,2025-03-20,Platform,10350,UK Market Launch Execution 🇬🇧,Advanced Analytics Dashboard,AI Voice Clone Technology 🎤,Medium,Pending,Team,8,Development,Day 63 of 300-day roadmap to unicorn status
+64,2025-03-21,Growth,10650,German Market Acceleration 🇩🇪,Mobile App Development Sprint 📱,Enterprise Security Compliance 🔒,Medium,Pending,Team,8,Development,Day 64 of 300-day roadmap to unicorn status
+65,2025-03-22,Platform,11100,Advanced AI Features Development 🤖,Customer Success Program Optimization 📈,Platform Scalability Improvements 🏗️,Medium,Pending,Team,8,Development,Day 65 of 300-day roadmap to unicorn status
+66,2025-03-23,Platform,11550,White-label Platform Development 🏷️,International Partnership Expansion 🤝,Team Building and Hiring 👥,Medium,Pending,Team,8,Development,Day 66 of 300-day roadmap to unicorn status
+67,2025-03-24,Platform,12200,Mobile App Completion Sprint 📱,AI Feature Beta Testing 🤖,Team Building Virtual Session 🏡,Medium,Pending,Team,8,Development,Day 67 of 300-day roadmap to unicorn status
+68,2025-03-25,Platform,12200,Mobile App Final Development 📱,AI Beta Feedback Analysis 🤖,Strategic Planning for Week 10 📈,Medium,Pending,Team,8,Development,Day 68 of 300-day roadmap to unicorn status
+69,2025-03-26,Platform,12200,Mobile App Store Submission 📱,First Series A Investor Meeting,AI Features Public Launch 🤖,Medium,Pending,Team,8,Development,Day 69 of 300-day roadmap to unicorn status
+70,2025-03-27,Platform,13200,Mobile App Store Success 📱,Index Ventures Series A Meeting,AI Feature Optimization 🤖,High,Pending,Team,8,Development,Day 70 of 300-day roadmap to unicorn status
+71,2025-03-28,Platform,13800,Android App Launch Celebration 📱,Bessemer Venture Partners Meeting,Enterprise Deal Closure Focus,Medium,Pending,Team,8,Development,Day 71 of 300-day roadmap to unicorn status
+72,2025-03-29,Platform,14600,€15k MRR Milestone Achievement,Team Scaling Completion 👥,Mobile App Marketing Optimization 📱,Medium,Pending,Team,8,Development,Day 72 of 300-day roadmap to unicorn status
+73,2025-03-30,Platform,15100,€15k MRR Milestone Celebration 🎉,Series A Due Diligence Management 📋,International Market Acceleration,Medium,Pending,Team,8,Development,Day 73 of 300-day roadmap to unicorn status
+74,2025-03-31,Growth,15650,Strategic Planning Session Launch,Series A Term Sheet Strategy,International Expansion Master Plan,Medium,Pending,Team,8,Development,Day 74 of 300-day roadmap to unicorn status
+75,2025-04-01,Growth,18500,Phase 3 Mid-Point Strategic Review,Series A Investor Momentum 💰,US Market Entry Preparation 🇺🇸,Medium,Pending,Team,8,Development,Day 75 of 300-day roadmap to unicorn status
+76,2025-04-02,Platform,18500,Strategic Plan Execution Launch,Series A Term Sheet Week Launch,Germany Market Acceleration 🇩🇪,Medium,Pending,Team,8,Development,Day 76 of 300-day roadmap to unicorn status
+77,2025-04-03,Platform,19200,UK Market Acceleration to €5k 🇬🇧,Netherlands Market Entry 🇳,AI Features Enterprise Rollout 🤖,Medium,Pending,Team,8,Development,Day 77 of 300-day roadmap to unicorn status
+78,2025-04-04,Platform,20400,Spain Market Entry Launch 🇪🇸,Enterprise White-label Deal Closure 🏷️,Mobile App Feature Enhancement 📱,Medium,Pending,Team,8,Development,Day 78 of 300-day roadmap to unicorn status
+79,2025-04-05,Growth,21600,Series A Final Negotiations,Second White-label Enterprise Deal 🏷️,€25k MRR Milestone Preparation,Medium,Pending,Team,8,Development,Day 79 of 300-day roadmap to unicorn status
+80,2025-04-06,Platform,23800,SERIES A SIGNATURE CELEBRATION 💰,€25k MRR MILESTONE ACHIEVEMENT,Global Press and Media Blitz 📺,High,Pending,Team,8,Development,Day 80 of 300-day roadmap to unicorn status
+81,2025-04-07,Platform,25000,Series A Capital Deployment Strategy 💰,Aggressive Team Scaling Launch 👥,US Market Entry Preparation 🇺🇸,Medium,Pending,Team,8,Development,Day 81 of 300-day roadmap to unicorn status
+82,2025-04-08,Platform,26200,First Series A Hire Completion 👥,Enhanced Enterprise Platform Launch 🏢,US Market Entry Acceleration 🇺🇸,Medium,Pending,Team,8,Development,Day 82 of 300-day roadmap to unicorn status
+83,2025-04-09,Platform,24915,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 83 of 300-day roadmap to unicorn status
+84,2025-04-10,Platform,25593,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 84 of 300-day roadmap to unicorn status
+85,2025-04-11,Platform,29200,€30k MRR Milestone Push,US VP Sales Final Selection 🇺🇸,Industry-Specific AI Models Launch 🤖,Medium,Pending,Team,8,Development,Day 85 of 300-day roadmap to unicorn status
+86,2025-04-12,Platform,26949,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 86 of 300-day roadmap to unicorn status
+87,2025-04-13,Platform,27627,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 87 of 300-day roadmap to unicorn status
+88,2025-04-14,Platform,28305,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 88 of 300-day roadmap to unicorn status
+89,2025-04-15,Platform,28983,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 89 of 300-day roadmap to unicorn status
+90,2025-04-16,Platform,25000,US Market Launch Strategy 🇺🇸,Mobile App Beta Launch 📱,Enterprise Sales Pipeline Scaling 🏢,Critical,Pending,Team,8,Development,Day 90 of 300-day roadmap to unicorn status
+91,2025-04-17,Platform,30339,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 91 of 300-day roadmap to unicorn status
+92,2025-04-18,Platform,31017,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 92 of 300-day roadmap to unicorn status
+93,2025-04-19,Platform,31695,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 93 of 300-day roadmap to unicorn status
+94,2025-04-20,Platform,32373,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 94 of 300-day roadmap to unicorn status
+95,2025-04-21,Platform,33051,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 95 of 300-day roadmap to unicorn status
+96,2025-04-22,Platform,33729,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 96 of 300-day roadmap to unicorn status
+97,2025-04-23,Platform,34407,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 97 of 300-day roadmap to unicorn status
+98,2025-04-24,Platform,35085,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 98 of 300-day roadmap to unicorn status
+99,2025-04-25,Platform,35763,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 99 of 300-day roadmap to unicorn status
+100,2025-04-26,Platform,36441,International Market Entry,Platform Feature Development,Strategic Partnerships,High,Pending,Team,8,Development,Day 100 of 300-day roadmap to unicorn status
+101,2025-04-27,Platform,37119,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 101 of 300-day roadmap to unicorn status
+102,2025-04-28,Platform,37797,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 102 of 300-day roadmap to unicorn status
+103,2025-04-29,Platform,38475,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 103 of 300-day roadmap to unicorn status
+104,2025-04-30,Platform,39153,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 104 of 300-day roadmap to unicorn status
+105,2025-05-01,Platform,39831,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 105 of 300-day roadmap to unicorn status
+106,2025-05-02,Platform,40508,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 106 of 300-day roadmap to unicorn status
+107,2025-05-03,Platform,41186,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 107 of 300-day roadmap to unicorn status
+108,2025-05-04,Platform,41864,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 108 of 300-day roadmap to unicorn status
+109,2025-05-05,Platform,42542,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 109 of 300-day roadmap to unicorn status
+110,2025-05-06,Platform,43220,International Market Entry,Platform Feature Development,Strategic Partnerships,High,Pending,Team,8,Development,Day 110 of 300-day roadmap to unicorn status
+111,2025-05-07,Platform,43898,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 111 of 300-day roadmap to unicorn status
+112,2025-05-08,Platform,44576,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 112 of 300-day roadmap to unicorn status
+113,2025-05-09,Platform,45254,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 113 of 300-day roadmap to unicorn status
+114,2025-05-10,Platform,45932,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 114 of 300-day roadmap to unicorn status
+115,2025-05-11,Platform,46610,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 115 of 300-day roadmap to unicorn status
+116,2025-05-12,Platform,47288,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 116 of 300-day roadmap to unicorn status
+117,2025-05-13,Platform,47966,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 117 of 300-day roadmap to unicorn status
+118,2025-05-14,Platform,48644,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 118 of 300-day roadmap to unicorn status
+119,2025-05-15,Platform,49322,International Market Entry,Platform Feature Development,Strategic Partnerships,Medium,Pending,Team,8,Development,Day 119 of 300-day roadmap to unicorn status
+120,2025-05-16,Growth,49200,€50k MRR Milestone Achievement,Series A Pitch Deck Final,Platform Architecture Review 🏗️,Critical,Pending,Team,8,Development,Day 120 of 300-day roadmap to unicorn status
+121,2025-05-17,Series A,50000,Series A Roadshow Launch 💰,US Market Full Rollout 🇺🇸,Enterprise AI Suite Development 🤖,Medium,Pending,Team,8,Development,Day 121 of 300-day roadmap to unicorn status
+122,2025-05-18,Platform,51685,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 122 of 300-day roadmap to unicorn status
+123,2025-05-19,Platform,53371,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 123 of 300-day roadmap to unicorn status
+124,2025-05-20,Platform,55056,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 124 of 300-day roadmap to unicorn status
+125,2025-05-21,Platform,56742,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 125 of 300-day roadmap to unicorn status
+126,2025-05-22,Platform,58427,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 126 of 300-day roadmap to unicorn status
+127,2025-05-23,Platform,60112,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 127 of 300-day roadmap to unicorn status
+128,2025-05-24,Platform,61798,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 128 of 300-day roadmap to unicorn status
+129,2025-05-25,Platform,63483,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 129 of 300-day roadmap to unicorn status
+130,2025-05-26,Platform,65169,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,High,Pending,Team,8,Development,Day 130 of 300-day roadmap to unicorn status
+131,2025-05-27,Platform,66854,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 131 of 300-day roadmap to unicorn status
+132,2025-05-28,Platform,68539,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 132 of 300-day roadmap to unicorn status
+133,2025-05-29,Platform,70225,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 133 of 300-day roadmap to unicorn status
+134,2025-05-30,Platform,71910,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 134 of 300-day roadmap to unicorn status
+135,2025-05-31,Platform,73596,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 135 of 300-day roadmap to unicorn status
+136,2025-06-01,Platform,75281,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 136 of 300-day roadmap to unicorn status
+137,2025-06-02,Platform,76966,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 137 of 300-day roadmap to unicorn status
+138,2025-06-03,Platform,78652,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 138 of 300-day roadmap to unicorn status
+139,2025-06-04,Platform,80337,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 139 of 300-day roadmap to unicorn status
+140,2025-06-05,Growth,85000,Series A Utilization Strategy 💰,US Market Domination Strategy 🇺🇸,Enterprise AI Platform Launch 🤖,High,Pending,Team,8,Development,Day 140 of 300-day roadmap to unicorn status
+141,2025-06-06,Platform,83708,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 141 of 300-day roadmap to unicorn status
+142,2025-06-07,Platform,85393,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 142 of 300-day roadmap to unicorn status
+143,2025-06-08,Platform,87079,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 143 of 300-day roadmap to unicorn status
+144,2025-06-09,Platform,88764,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 144 of 300-day roadmap to unicorn status
+145,2025-06-10,Platform,90449,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 145 of 300-day roadmap to unicorn status
+146,2025-06-11,Platform,92135,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 146 of 300-day roadmap to unicorn status
+147,2025-06-12,Platform,93820,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 147 of 300-day roadmap to unicorn status
+148,2025-06-13,Platform,95506,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 148 of 300-day roadmap to unicorn status
+149,2025-06-14,Platform,97191,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 149 of 300-day roadmap to unicorn status
+150,2025-06-15,Growth,100000,Series A Term Sheet Signature 📝,€100k MRR Milestone Celebration 🎉,Scale-up Operations Implementation 🏢,Critical,Pending,Team,8,Development,Day 150 of 300-day roadmap to unicorn status
+151,2025-06-16,Platform,100562,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 151 of 300-day roadmap to unicorn status
+152,2025-06-17,Platform,102247,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 152 of 300-day roadmap to unicorn status
+153,2025-06-18,Platform,103933,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 153 of 300-day roadmap to unicorn status
+154,2025-06-19,Platform,105618,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 154 of 300-day roadmap to unicorn status
+155,2025-06-20,Platform,107303,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 155 of 300-day roadmap to unicorn status
+156,2025-06-21,Platform,108989,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 156 of 300-day roadmap to unicorn status
+157,2025-06-22,Platform,110674,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 157 of 300-day roadmap to unicorn status
+158,2025-06-23,Platform,112360,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 158 of 300-day roadmap to unicorn status
+159,2025-06-24,Platform,114045,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 159 of 300-day roadmap to unicorn status
+160,2025-06-25,Platform,115730,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,High,Pending,Team,8,Development,Day 160 of 300-day roadmap to unicorn status
+161,2025-06-26,Platform,117416,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 161 of 300-day roadmap to unicorn status
+162,2025-06-27,Platform,119101,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 162 of 300-day roadmap to unicorn status
+163,2025-06-28,Platform,120787,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 163 of 300-day roadmap to unicorn status
+164,2025-06-29,Platform,122472,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 164 of 300-day roadmap to unicorn status
+165,2025-06-30,Platform,124157,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 165 of 300-day roadmap to unicorn status
+166,2025-07-01,Platform,125843,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 166 of 300-day roadmap to unicorn status
+167,2025-07-02,Platform,127528,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 167 of 300-day roadmap to unicorn status
+168,2025-07-03,Platform,129213,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 168 of 300-day roadmap to unicorn status
+169,2025-07-04,Platform,130899,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 169 of 300-day roadmap to unicorn status
+170,2025-07-05,Platform,132584,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,High,Pending,Team,8,Development,Day 170 of 300-day roadmap to unicorn status
+171,2025-07-06,Platform,134270,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 171 of 300-day roadmap to unicorn status
+172,2025-07-07,Platform,135955,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 172 of 300-day roadmap to unicorn status
+173,2025-07-08,Platform,137640,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 173 of 300-day roadmap to unicorn status
+174,2025-07-09,Platform,139326,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 174 of 300-day roadmap to unicorn status
+175,2025-07-10,Platform,141011,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 175 of 300-day roadmap to unicorn status
+176,2025-07-11,Platform,142697,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 176 of 300-day roadmap to unicorn status
+177,2025-07-12,Platform,144382,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 177 of 300-day roadmap to unicorn status
+178,2025-07-13,Platform,146067,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 178 of 300-day roadmap to unicorn status
+179,2025-07-14,Platform,147753,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 179 of 300-day roadmap to unicorn status
+180,2025-07-15,Platform,149438,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Critical,Pending,Team,8,Development,Day 180 of 300-day roadmap to unicorn status
+181,2025-07-16,Platform,151124,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 181 of 300-day roadmap to unicorn status
+182,2025-07-17,Platform,152809,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 182 of 300-day roadmap to unicorn status
+183,2025-07-18,Platform,154494,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 183 of 300-day roadmap to unicorn status
+184,2025-07-19,Platform,156180,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 184 of 300-day roadmap to unicorn status
+185,2025-07-20,Platform,157865,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 185 of 300-day roadmap to unicorn status
+186,2025-07-21,Platform,159551,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 186 of 300-day roadmap to unicorn status
+187,2025-07-22,Platform,161236,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 187 of 300-day roadmap to unicorn status
+188,2025-07-23,Platform,162921,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 188 of 300-day roadmap to unicorn status
+189,2025-07-24,Platform,164607,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 189 of 300-day roadmap to unicorn status
+190,2025-07-25,Platform,166292,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,High,Pending,Team,8,Development,Day 190 of 300-day roadmap to unicorn status
+191,2025-07-26,Platform,167978,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 191 of 300-day roadmap to unicorn status
+192,2025-07-27,Platform,169663,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 192 of 300-day roadmap to unicorn status
+193,2025-07-28,Platform,171348,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 193 of 300-day roadmap to unicorn status
+194,2025-07-29,Platform,173034,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 194 of 300-day roadmap to unicorn status
+195,2025-07-30,Platform,174719,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 195 of 300-day roadmap to unicorn status
+196,2025-07-31,Platform,176404,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 196 of 300-day roadmap to unicorn status
+197,2025-08-01,Platform,178090,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 197 of 300-day roadmap to unicorn status
+198,2025-08-02,Platform,179775,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 198 of 300-day roadmap to unicorn status
+199,2025-08-03,Platform,181461,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 199 of 300-day roadmap to unicorn status
+200,2025-08-04,Platform,183146,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,High,Pending,Team,8,Development,Day 200 of 300-day roadmap to unicorn status
+201,2025-08-05,Platform,184831,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 201 of 300-day roadmap to unicorn status
+202,2025-08-06,Platform,186517,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 202 of 300-day roadmap to unicorn status
+203,2025-08-07,Platform,188202,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 203 of 300-day roadmap to unicorn status
+204,2025-08-08,Platform,189888,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 204 of 300-day roadmap to unicorn status
+205,2025-08-09,Platform,191573,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 205 of 300-day roadmap to unicorn status
+206,2025-08-10,Platform,193258,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 206 of 300-day roadmap to unicorn status
+207,2025-08-11,Platform,194944,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 207 of 300-day roadmap to unicorn status
+208,2025-08-12,Platform,196629,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 208 of 300-day roadmap to unicorn status
+209,2025-08-13,Platform,198315,Series A Fundraising Management,Global Operations Expansion,Advanced Product Features,Medium,Pending,Team,8,Development,Day 209 of 300-day roadmap to unicorn status
+210,2025-08-14,Growth,200000,€200k MRR Achievement 🏆,Market Leadership Position,Global Operations Excellence,Critical,Pending,Team,8,Development,Day 210 of 300-day roadmap to unicorn status
+211,2025-08-15,Growth,200000,Unicorn Roadmap Execution,Next-Gen AI Platform Development 🤖,Global Market Completion,Medium,Pending,Team,8,Development,Day 211 of 300-day roadmap to unicorn status
+212,2025-08-16,Platform,203371,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 212 of 300-day roadmap to unicorn status
+213,2025-08-17,Platform,206742,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 213 of 300-day roadmap to unicorn status
+214,2025-08-18,Platform,210112,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 214 of 300-day roadmap to unicorn status
+215,2025-08-19,Platform,213483,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 215 of 300-day roadmap to unicorn status
+216,2025-08-20,Platform,216854,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 216 of 300-day roadmap to unicorn status
+217,2025-08-21,Platform,220225,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 217 of 300-day roadmap to unicorn status
+218,2025-08-22,Platform,223596,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 218 of 300-day roadmap to unicorn status
+219,2025-08-23,Platform,226966,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 219 of 300-day roadmap to unicorn status
+220,2025-08-24,Platform,230337,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,High,Pending,Team,8,Development,Day 220 of 300-day roadmap to unicorn status
+221,2025-08-25,Platform,233708,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 221 of 300-day roadmap to unicorn status
+222,2025-08-26,Platform,237079,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 222 of 300-day roadmap to unicorn status
+223,2025-08-27,Platform,240449,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 223 of 300-day roadmap to unicorn status
+224,2025-08-28,Platform,243820,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 224 of 300-day roadmap to unicorn status
+225,2025-08-29,Platform,247191,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 225 of 300-day roadmap to unicorn status
+226,2025-08-30,Platform,250562,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 226 of 300-day roadmap to unicorn status
+227,2025-08-31,Platform,253933,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 227 of 300-day roadmap to unicorn status
+228,2025-09-01,Platform,257303,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 228 of 300-day roadmap to unicorn status
+229,2025-09-02,Platform,260674,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 229 of 300-day roadmap to unicorn status
+230,2025-09-03,Platform,264045,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,High,Pending,Team,8,Development,Day 230 of 300-day roadmap to unicorn status
+231,2025-09-04,Platform,267416,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 231 of 300-day roadmap to unicorn status
+232,2025-09-05,Platform,270787,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 232 of 300-day roadmap to unicorn status
+233,2025-09-06,Platform,274157,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 233 of 300-day roadmap to unicorn status
+234,2025-09-07,Platform,277528,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 234 of 300-day roadmap to unicorn status
+235,2025-09-08,Platform,280899,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 235 of 300-day roadmap to unicorn status
+236,2025-09-09,Platform,284270,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 236 of 300-day roadmap to unicorn status
+237,2025-09-10,Platform,287640,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 237 of 300-day roadmap to unicorn status
+238,2025-09-11,Platform,291011,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 238 of 300-day roadmap to unicorn status
+239,2025-09-12,Platform,294382,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 239 of 300-day roadmap to unicorn status
+240,2025-09-13,Platform,297753,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Critical,Pending,Team,8,Development,Day 240 of 300-day roadmap to unicorn status
+241,2025-09-14,Platform,301124,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 241 of 300-day roadmap to unicorn status
+242,2025-09-15,Platform,304494,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 242 of 300-day roadmap to unicorn status
+243,2025-09-16,Platform,307865,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 243 of 300-day roadmap to unicorn status
+244,2025-09-17,Platform,311236,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 244 of 300-day roadmap to unicorn status
+245,2025-09-18,Platform,314607,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 245 of 300-day roadmap to unicorn status
+246,2025-09-19,Platform,317978,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 246 of 300-day roadmap to unicorn status
+247,2025-09-20,Platform,321348,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 247 of 300-day roadmap to unicorn status
+248,2025-09-21,Platform,324719,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 248 of 300-day roadmap to unicorn status
+249,2025-09-22,Platform,328090,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 249 of 300-day roadmap to unicorn status
+250,2025-09-23,Growth,350000,Unicorn Metrics Review,AI Platform Global Domination 🤖,Series B Preparation Launch 💰,High,Pending,Team,8,Development,Day 250 of 300-day roadmap to unicorn status
+251,2025-09-24,Platform,334831,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 251 of 300-day roadmap to unicorn status
+252,2025-09-25,Platform,338202,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 252 of 300-day roadmap to unicorn status
+253,2025-09-26,Platform,341573,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 253 of 300-day roadmap to unicorn status
+254,2025-09-27,Platform,344944,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 254 of 300-day roadmap to unicorn status
+255,2025-09-28,Platform,348315,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 255 of 300-day roadmap to unicorn status
+256,2025-09-29,Platform,351685,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 256 of 300-day roadmap to unicorn status
+257,2025-09-30,Platform,355056,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 257 of 300-day roadmap to unicorn status
+258,2025-10-01,Platform,358427,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 258 of 300-day roadmap to unicorn status
+259,2025-10-02,Platform,361798,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 259 of 300-day roadmap to unicorn status
+260,2025-10-03,Platform,365169,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,High,Pending,Team,8,Development,Day 260 of 300-day roadmap to unicorn status
+261,2025-10-04,Platform,368539,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 261 of 300-day roadmap to unicorn status
+262,2025-10-05,Platform,371910,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 262 of 300-day roadmap to unicorn status
+263,2025-10-06,Platform,375281,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 263 of 300-day roadmap to unicorn status
+264,2025-10-07,Platform,378652,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 264 of 300-day roadmap to unicorn status
+265,2025-10-08,Platform,382022,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 265 of 300-day roadmap to unicorn status
+266,2025-10-09,Platform,385393,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 266 of 300-day roadmap to unicorn status
+267,2025-10-10,Platform,388764,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 267 of 300-day roadmap to unicorn status
+268,2025-10-11,Platform,392135,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 268 of 300-day roadmap to unicorn status
+269,2025-10-12,Platform,395506,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 269 of 300-day roadmap to unicorn status
+270,2025-10-13,Platform,398876,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Critical,Pending,Team,8,Development,Day 270 of 300-day roadmap to unicorn status
+271,2025-10-14,Platform,402247,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 271 of 300-day roadmap to unicorn status
+272,2025-10-15,Platform,405618,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 272 of 300-day roadmap to unicorn status
+273,2025-10-16,Platform,408989,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 273 of 300-day roadmap to unicorn status
+274,2025-10-17,Platform,412360,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 274 of 300-day roadmap to unicorn status
+275,2025-10-18,Platform,415730,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 275 of 300-day roadmap to unicorn status
+276,2025-10-19,Platform,419101,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 276 of 300-day roadmap to unicorn status
+277,2025-10-20,Platform,422472,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 277 of 300-day roadmap to unicorn status
+278,2025-10-21,Platform,425843,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 278 of 300-day roadmap to unicorn status
+279,2025-10-22,Platform,429213,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 279 of 300-day roadmap to unicorn status
+280,2025-10-23,Platform,432584,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,High,Pending,Team,8,Development,Day 280 of 300-day roadmap to unicorn status
+281,2025-10-24,Platform,435955,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 281 of 300-day roadmap to unicorn status
+282,2025-10-25,Platform,439326,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 282 of 300-day roadmap to unicorn status
+283,2025-10-26,Platform,442697,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 283 of 300-day roadmap to unicorn status
+284,2025-10-27,Platform,446067,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 284 of 300-day roadmap to unicorn status
+285,2025-10-28,Platform,449438,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 285 of 300-day roadmap to unicorn status
+286,2025-10-29,Platform,452809,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 286 of 300-day roadmap to unicorn status
+287,2025-10-30,Platform,456180,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 287 of 300-day roadmap to unicorn status
+288,2025-10-31,Platform,459551,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 288 of 300-day roadmap to unicorn status
+289,2025-11-01,Platform,462921,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 289 of 300-day roadmap to unicorn status
+290,2025-11-02,Platform,466292,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,High,Pending,Team,8,Development,Day 290 of 300-day roadmap to unicorn status
+291,2025-11-03,Platform,469663,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 291 of 300-day roadmap to unicorn status
+292,2025-11-04,Platform,473034,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 292 of 300-day roadmap to unicorn status
+293,2025-11-05,Platform,476404,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 293 of 300-day roadmap to unicorn status
+294,2025-11-06,Platform,479775,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 294 of 300-day roadmap to unicorn status
+295,2025-11-07,Platform,483146,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 295 of 300-day roadmap to unicorn status
+296,2025-11-08,Platform,486517,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 296 of 300-day roadmap to unicorn status
+297,2025-11-09,Platform,489888,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 297 of 300-day roadmap to unicorn status
+298,2025-11-10,Platform,493258,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 298 of 300-day roadmap to unicorn status
+299,2025-11-11,Platform,496629,Unicorn Metrics Achievement,Global Market Dominance,Innovation & R&D Leadership,Medium,Pending,Team,8,Development,Day 299 of 300-day roadmap to unicorn status
+300,2025-11-12,Foundation,500000,UNICORN STATUS CELEBRATION,Global Team Celebration,Market Dominance Confirmation,Critical,Pending,Team,8,Development,Day 300 of 300-day roadmap to unicorn status

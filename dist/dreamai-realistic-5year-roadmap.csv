@@ -1,0 +1,240 @@
+Month,Phase,Target_MRR,Team_Size,Key_Milestone,Priority,Estimated_Hours,Category
+1,Discovery & MVP,500,1,Market research & customer interviews,High,160,Research
+1,Discovery & MVP,500,1,MVP product specification,High,120,Development
+1,Discovery & MVP,500,1,France-Israel coordination meeting,Medium,8,Coordination
+2,Discovery & MVP,1000,1,MVP development start,High,160,Development
+2,Discovery & MVP,1000,1,First 10 customer interviews,High,40,Research
+2,Discovery & MVP,1000,1,Landing page & basic marketing,Medium,80,Marketing
+2,Discovery & MVP,1000,1,France-Israel progress sync,Medium,8,Coordination
+3,Discovery & MVP,1500,2,MVP beta release,High,140,Development
+3,Discovery & MVP,1500,2,First hire: Developer/Co-founder,High,60,HR
+3,Discovery & MVP,1500,2,Beta user feedback collection,High,80,Research
+3,Discovery & MVP,1500,2,France-Israel team expansion planning,Medium,8,Coordination
+4,Discovery & MVP,2500,2,Product-market fit validation,High,120,Research
+4,Discovery & MVP,2500,2,MVP iteration based on feedback,High,140,Development
+4,Discovery & MVP,2500,2,First paying customers (5-10),High,100,Sales
+4,Discovery & MVP,2500,2,France-Israel sales strategy alignment,Medium,8,Coordination
+5,Discovery & MVP,4000,2,Sales process documentation,High,80,Sales
+5,Discovery & MVP,4000,2,Customer success processes,Medium,60,Operations
+5,Discovery & MVP,4000,2,Pricing strategy optimization,High,40,Strategy
+5,Discovery & MVP,4000,2,Monthly France-Israel review,Medium,8,Coordination
+6,Discovery & MVP,6000,3,Second hire: Sales/Marketing,High,80,HR
+6,Discovery & MVP,6000,3,Product roadmap refinement,High,60,Strategy
+6,Discovery & MVP,6000,3,Customer acquisition optimization,High,120,Marketing
+6,Discovery & MVP,6000,3,France-Israel market analysis,Medium,8,Coordination
+7,Discovery & MVP,8000,3,Marketing automation setup,Medium,100,Marketing
+7,Discovery & MVP,8000,3,Customer retention analysis,High,60,Research
+7,Discovery & MVP,8000,3,Product feature prioritization,High,80,Development
+7,Discovery & MVP,8000,3,France-Israel partnership opportunities,Medium,8,Coordination
+8,Discovery & MVP,10000,3,Sales funnel optimization,High,100,Sales
+8,Discovery & MVP,10000,3,Customer support processes,Medium,80,Operations
+8,Discovery & MVP,10000,3,Market expansion research,Medium,60,Research
+8,Discovery & MVP,10000,3,France-Israel expansion planning,Medium,8,Coordination
+9,Discovery & MVP,12000,3,Product stability improvements,High,120,Development
+9,Discovery & MVP,12000,3,Customer testimonials & case studies,High,60,Marketing
+9,Discovery & MVP,12000,3,Competitive analysis,Medium,40,Research
+9,Discovery & MVP,12000,3,France-Israel competitive landscape,Medium,8,Coordination
+10,Discovery & MVP,15000,4,Third hire: Customer Success,High,80,HR
+10,Discovery & MVP,15000,4,Revenue growth acceleration,High,140,Sales
+10,Discovery & MVP,15000,4,Product scalability planning,High,80,Development
+10,Discovery & MVP,15000,4,France-Israel talent pipeline,Medium,8,Coordination
+11,Discovery & MVP,18000,4,Pre-seed fundraising preparation,High,100,Fundraising
+11,Discovery & MVP,18000,4,Financial tracking & KPIs,High,60,Finance
+11,Discovery & MVP,18000,4,Team processes & culture,Medium,40,HR
+11,Discovery & MVP,18000,4,France-Israel investor introductions,High,16,Coordination
+12,Discovery & MVP,25000,4,Year 1 review & Year 2 planning,High,80,Strategy
+12,Discovery & MVP,25000,4,Pre-seed round execution,High,120,Fundraising
+12,Discovery & MVP,25000,4,Product roadmap for Year 2,High,60,Strategy
+12,Discovery & MVP,25000,4,France-Israel annual strategy session,High,16,Coordination
+13,Initial Traction,30000,5,Fourth hire: Product Manager,High,80,HR
+13,Initial Traction,30000,5,Product feature expansion,High,140,Development
+13,Initial Traction,30000,5,Sales team scaling,High,100,Sales
+13,Initial Traction,30000,5,France-Israel product alignment,Medium,8,Coordination
+14,Initial Traction,35000,5,Customer segmentation optimization,High,80,Research
+14,Initial Traction,35000,5,Marketing channel diversification,High,120,Marketing
+14,Initial Traction,35000,5,Operational efficiency improvements,Medium,60,Operations
+14,Initial Traction,35000,5,France-Israel market differentiation,Medium,8,Coordination
+15,Initial Traction,40000,6,Fifth hire: Marketing Manager,High,80,HR
+15,Initial Traction,40000,6,Partnership program launch,High,100,Business Development
+15,Initial Traction,40000,6,Customer success automation,Medium,80,Operations
+15,Initial Traction,40000,6,France-Israel partnership strategy,Medium,8,Coordination
+16,Initial Traction,45000,6,Product analytics implementation,High,100,Development
+16,Initial Traction,45000,6,Sales process optimization,High,120,Sales
+16,Initial Traction,45000,6,Team communication tools,Medium,40,Operations
+16,Initial Traction,45000,6,France-Israel team coordination tools,Medium,8,Coordination
+17,Initial Traction,50000,6,Customer onboarding optimization,High,100,Operations
+17,Initial Traction,50000,6,Content marketing scaling,High,120,Marketing
+17,Initial Traction,50000,6,Product quality assurance,High,80,Development
+17,Initial Traction,50000,6,France-Israel quality standards,Medium,8,Coordination
+18,Initial Traction,55000,7,Sixth hire: Business Development,High,80,HR
+18,Initial Traction,55000,7,Enterprise sales strategy,High,120,Sales
+18,Initial Traction,55000,7,Product security enhancements,High,100,Development
+18,Initial Traction,55000,7,France-Israel enterprise outreach,Medium,8,Coordination
+19,Initial Traction,60000,7,Customer feedback loops,High,80,Research
+19,Initial Traction,60000,7,Sales territory management,High,100,Sales
+19,Initial Traction,60000,7,Product performance monitoring,Medium,60,Development
+19,Initial Traction,60000,7,France-Israel performance metrics,Medium,8,Coordination
+20,Initial Traction,65000,7,Market expansion planning,High,100,Strategy
+20,Initial Traction,65000,7,Team leadership development,Medium,60,HR
+20,Initial Traction,65000,7,Customer retention programs,High,80,Operations
+20,Initial Traction,65000,7,France-Israel retention strategies,Medium,8,Coordination
+21,Initial Traction,70000,8,Seventh hire: Data Analyst,High,80,HR
+21,Initial Traction,70000,8,Data-driven decision making,High,120,Research
+21,Initial Traction,70000,8,Product feature usage analysis,High,100,Development
+21,Initial Traction,70000,8,France-Israel data sharing protocols,Medium,8,Coordination
+22,Initial Traction,75000,8,Customer acquisition cost optimization,High,100,Marketing
+22,Initial Traction,75000,8,Sales performance tracking,High,80,Sales
+22,Initial Traction,75000,8,Product roadmap validation,High,60,Strategy
+22,Initial Traction,75000,8,France-Israel market validation,Medium,8,Coordination
+23,Initial Traction,85000,8,Seed fundraising preparation,High,120,Fundraising
+23,Initial Traction,85000,8,Financial projections & modeling,High,80,Finance
+23,Initial Traction,85000,8,Investor pitch deck creation,High,100,Fundraising
+23,Initial Traction,85000,8,France-Israel investor network,High,16,Coordination
+24,Initial Traction,100000,8,Year 2 review & Year 3 planning,High,80,Strategy
+24,Initial Traction,100000,8,Seed round execution,High,140,Fundraising
+24,Initial Traction,100000,8,Team scaling strategy,High,80,HR
+24,Initial Traction,100000,8,France-Israel growth strategy review,High,16,Coordination
+25,Growth,120000,10,Two new hires: Engineering,High,100,HR
+25,Growth,120000,10,Product architecture scaling,High,140,Development
+25,Growth,120000,10,International market research,High,100,Research
+25,Growth,120000,10,France-Israel expansion coordination,Medium,8,Coordination
+26,Growth,140000,10,Sales team expansion (2 hires),High,100,HR
+26,Growth,140000,10,Customer success scaling,High,120,Operations
+26,Growth,140000,10,Marketing automation advanced,High,100,Marketing
+26,Growth,140000,10,France-Israel marketing localization,Medium,8,Coordination
+27,Growth,160000,12,Product feature specialization,High,140,Development
+27,Growth,160000,12,Enterprise customer acquisition,High,120,Sales
+27,Growth,160000,12,Partnership channel development,High,100,Business Development
+27,Growth,160000,12,France-Israel partnership mapping,Medium,8,Coordination
+28,Growth,180000,12,Customer support scaling,High,100,Operations
+28,Growth,180000,12,Product integrations development,High,120,Development
+28,Growth,180000,12,Market positioning refinement,High,80,Marketing
+28,Growth,180000,12,France-Israel brand positioning,Medium,8,Coordination
+29,Growth,200000,14,Management layer establishment,High,80,HR
+29,Growth,200000,14,Process documentation & training,High,100,Operations
+29,Growth,200000,14,Product API development,High,120,Development
+29,Growth,200000,14,France-Israel process standardization,Medium,8,Coordination
+30,Growth,220000,14,Performance management systems,High,80,HR
+30,Growth,220000,14,Customer analytics platform,High,120,Development
+30,Growth,220000,14,Competitive intelligence,High,60,Research
+30,Growth,220000,14,France-Israel competitive analysis,Medium,8,Coordination
+31,Growth,240000,16,Sales operations optimization,High,100,Sales
+31,Growth,240000,16,Product quality frameworks,High,80,Development
+31,Growth,240000,16,Customer success metrics,High,80,Operations
+31,Growth,240000,16,France-Israel success metrics alignment,Medium,8,Coordination
+32,Growth,260000,16,Marketing attribution modeling,High,100,Marketing
+32,Growth,260000,16,Product experimentation platform,High,120,Development
+32,Growth,260000,16,Team culture initiatives,Medium,60,HR
+32,Growth,260000,16,France-Israel culture exchange,Medium,8,Coordination
+33,Growth,280000,18,Revenue operations team,High,100,HR
+33,Growth,280000,18,Customer lifecycle optimization,High,120,Operations
+33,Growth,280000,18,Product security certification,High,80,Development
+33,Growth,280000,18,France-Israel security standards,Medium,8,Coordination
+34,Growth,290000,18,Strategic partnerships scaling,High,120,Business Development
+34,Growth,290000,18,Market research capabilities,High,80,Research
+34,Growth,290000,18,Product localization planning,High,100,Development
+34,Growth,290000,18,France-Israel localization strategy,Medium,8,Coordination
+35,Growth,295000,20,Series A fundraising preparation,High,140,Fundraising
+35,Growth,295000,20,Financial due diligence preparation,High,100,Finance
+35,Growth,295000,20,Growth strategy documentation,High,80,Strategy
+35,Growth,295000,20,France-Israel Series A coordination,High,16,Coordination
+36,Growth,300000,20,Year 3 review & Year 4 planning,High,100,Strategy
+36,Growth,300000,20,Series A round execution,High,160,Fundraising
+36,Growth,300000,20,Leadership team expansion,High,120,HR
+36,Growth,300000,20,France-Israel leadership alignment,High,16,Coordination
+37,Scale,350000,25,Multi-product strategy launch,High,140,Strategy
+37,Scale,350000,25,Engineering team scaling (5 hires),High,120,HR
+37,Scale,350000,25,International sales expansion,High,120,Sales
+37,Scale,350000,25,France-Israel product portfolio,Medium,8,Coordination
+38,Scale,400000,25,Product platform architecture,High,160,Development
+38,Scale,400000,25,Global customer support,High,120,Operations
+38,Scale,400000,25,Brand expansion strategy,High,100,Marketing
+38,Scale,400000,25,France-Israel brand coordination,Medium,8,Coordination
+39,Scale,450000,30,Geographic market expansion,High,140,Business Development
+39,Scale,450000,30,Enterprise product features,High,160,Development
+39,Scale,450000,30,Sales enablement platform,High,120,Sales
+39,Scale,450000,30,France-Israel market prioritization,Medium,8,Coordination
+40,Scale,500000,30,Customer success automation,High,120,Operations
+40,Scale,500000,30,Product analytics advancement,High,100,Development
+40,Scale,500000,30,Partnership ecosystem,High,120,Business Development
+40,Scale,500000,30,France-Israel ecosystem development,Medium,8,Coordination
+41,Scale,550000,35,Operational excellence programs,High,120,Operations
+41,Scale,550000,35,Product innovation labs,High,140,Development
+41,Scale,550000,35,Talent acquisition scaling,High,100,HR
+41,Scale,550000,35,France-Israel talent exchange,Medium,8,Coordination
+42,Scale,600000,35,Market intelligence capabilities,High,100,Research
+42,Scale,600000,35,Customer advisory boards,High,80,Strategy
+42,Scale,600000,35,Product compliance frameworks,High,120,Development
+42,Scale,600000,35,France-Israel regulatory alignment,Medium,8,Coordination
+43,Scale,650000,40,Strategic acquisition planning,High,120,Strategy
+43,Scale,650000,40,Technology platform scaling,High,160,Development
+43,Scale,650000,40,Global marketing campaigns,High,140,Marketing
+43,Scale,650000,40,France-Israel acquisition targets,Medium,8,Coordination
+44,Scale,700000,40,Revenue diversification,High,140,Strategy
+44,Scale,700000,40,Product portfolio optimization,High,120,Development
+44,Scale,700000,40,Customer experience excellence,High,120,Operations
+44,Scale,700000,40,France-Israel experience standards,Medium,8,Coordination
+45,Scale,750000,45,Organizational development,High,120,HR
+45,Scale,750000,45,Innovation pipeline management,High,140,Development
+45,Scale,750000,45,Market leadership positioning,High,120,Marketing
+45,Scale,750000,45,France-Israel thought leadership,Medium,8,Coordination
+46,Scale,800000,45,Performance optimization systems,High,120,Operations
+46,Scale,800000,45,Product ecosystem expansion,High,160,Development
+46,Scale,800000,45,Strategic partnerships scaling,High,140,Business Development
+46,Scale,800000,45,France-Israel partnership scaling,Medium,8,Coordination
+47,Scale,850000,50,Series B fundraising preparation,High,160,Fundraising
+47,Scale,850000,50,Growth trajectory validation,High,120,Strategy
+47,Scale,850000,50,Market expansion roadmap,High,140,Strategy
+47,Scale,850000,50,France-Israel Series B strategy,High,16,Coordination
+48,Scale,1000000,50,Year 4 review & Year 5 planning,High,120,Strategy
+48,Scale,1000000,50,Series B round execution,High,180,Fundraising
+48,Scale,1000000,50,Executive team completion,High,140,HR
+48,Scale,1000000,50,France-Israel executive alignment,High,16,Coordination
+49,Market Leadership,1200000,60,Global market domination strategy,High,160,Strategy
+49,Market Leadership,1200000,60,Technology leadership position,High,180,Development
+49,Market Leadership,1200000,60,Industry standards creation,High,140,Business Development
+49,Market Leadership,1200000,60,France-Israel industry leadership,Medium,8,Coordination
+50,Market Leadership,1400000,60,Strategic acquisition execution,High,180,Strategy
+50,Market Leadership,1400000,60,Product innovation acceleration,High,160,Development
+50,Market Leadership,1400000,60,Global team integration,High,140,HR
+50,Market Leadership,1400000,60,France-Israel integration excellence,Medium,8,Coordination
+51,Market Leadership,1600000,70,Market consolidation leadership,High,160,Strategy
+51,Market Leadership,1600000,70,Platform ecosystem dominance,High,180,Development
+51,Market Leadership,1600000,70,Thought leadership establishment,High,140,Marketing
+51,Market Leadership,1600000,70,France-Israel thought leadership,Medium,8,Coordination
+52,Market Leadership,1800000,70,International expansion completion,High,160,Business Development
+52,Market Leadership,1800000,70,Product category creation,High,180,Development
+52,Market Leadership,1800000,70,Customer advocacy programs,High,120,Operations
+52,Market Leadership,1800000,70,France-Israel advocacy leadership,Medium,8,Coordination
+53,Market Leadership,2000000,80,IPO preparation initiation,High,180,Finance
+53,Market Leadership,2000000,80,Corporate governance establishment,High,140,Operations
+53,Market Leadership,2000000,80,Public company readiness,High,160,Strategy
+53,Market Leadership,2000000,80,France-Israel public strategy,High,16,Coordination
+54,Market Leadership,2200000,80,Financial systems optimization,High,140,Finance
+54,Market Leadership,2200000,80,Regulatory compliance excellence,High,120,Operations
+54,Market Leadership,2200000,80,Investor relations setup,High,120,Finance
+54,Market Leadership,2200000,80,France-Israel investor relations,Medium,8,Coordination
+55,Market Leadership,2500000,90,Pre-IPO roadshow preparation,High,160,Finance
+55,Market Leadership,2500000,90,Brand global recognition,High,140,Marketing
+55,Market Leadership,2500000,90,Industry conference leadership,High,120,Marketing
+55,Market Leadership,2500000,90,France-Israel global presence,Medium,8,Coordination
+56,Market Leadership,3000000,90,Market timing optimization,High,140,Strategy
+56,Market Leadership,3000000,90,Technology moat strengthening,High,180,Development
+56,Market Leadership,3000000,90,Customer retention mastery,High,120,Operations
+56,Market Leadership,3000000,90,France-Israel retention excellence,Medium,8,Coordination
+57,Market Leadership,3500000,100,IPO filing and preparation,High,200,Finance
+57,Market Leadership,3500000,100,Public market education,High,160,Marketing
+57,Market Leadership,3500000,100,Stakeholder alignment,High,140,Strategy
+57,Market Leadership,3500000,100,France-Israel stakeholder unity,High,16,Coordination
+58,Market Leadership,4000000,100,Public company transition,High,180,Operations
+58,Market Leadership,4000000,100,Quarterly reporting systems,High,140,Finance
+58,Market Leadership,4000000,100,Analyst relations program,High,120,Marketing
+58,Market Leadership,4000000,100,France-Israel public coordination,Medium,8,Coordination
+59,Market Leadership,4500000,100,Post-IPO optimization,High,160,Strategy
+59,Market Leadership,4500000,100,Public market performance,High,140,Finance
+59,Market Leadership,4500000,100,Long-term vision execution,High,160,Strategy
+59,Market Leadership,4500000,100,France-Israel vision alignment,Medium,8,Coordination
+60,Market Leadership,5000000,100,5-year milestone celebration,High,120,Strategy
+60,Market Leadership,5000000,100,Next 5-year planning,High,160,Strategy
+60,Market Leadership,5000000,100,Legacy and impact assessment,High,100,Strategy
+60,Market Leadership,5000000,100,France-Israel partnership legacy,High,16,Coordination
