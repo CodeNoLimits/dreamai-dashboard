@@ -15,9 +15,7 @@ Dashboard visuel pour suivre la progression de DreamAI vers €100k MRR!
    - Choisissez GitHub
    - Cherchez "dreamai-master"
    - **IMPORTANT - Configuration:**
-     - Base directory: `dreamai-dashboard`
-     - Build command: `npm run build`
-     - Publish directory: `dreamai-dashboard/out`
+     - Netlify détecte automatiquement les bons réglages grâce au fichier `netlify.toml`. Vous n'avez pas besoin de remplir manuellement ces champs.
    - Cliquez sur "Deploy site"
 
 3. **C'est tout!** 🎉
@@ -33,7 +31,6 @@ Le dashboard fonctionne parfaitement sur mobile! Ajoutez-le à votre écran d'ac
 ## 💻 Test Local
 
 ```bash
-cd dreamai-dashboard
 npm install
 npm run dev
 ```
